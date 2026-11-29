@@ -9,7 +9,7 @@ Este módulo existe para que haya **exactamente un** contrato de esquema entre e
 ## Principios de Dominio
 
 - **Composición Fija**: Los clientes editan contenido dentro de modelos de entidad definidos (`Brand`, `Contact`, `Hero`, `About`, `Service`, `Stat`, `Schedule`, `Map`, `SEO`, `ImageRef`). No eligen ni reordenan secciones de layout.
-- **Agnóstico del Renderizador**: Este módulo no importa ni referencia `tinywasm/layout` ni ningún kit de UI. El mapeo del tema es manejado externamente por `veltylabs/sitetheme`.
+- **Agnóstico del Renderizador**: Este módulo no importa ni referencia `webtyp/layout` ni ningún kit de UI. El mapeo del tema es manejado externamente por `veltylabs/sitetheme`.
 - **Independiente del Hosting**: `ImageRef.Key` almacena claves de objeto R2, nunca URLs absolutas, evitando la dependencia de un solo proveedor de hosting.
 - **Unicidad Fail-Closed**: `Service.Slug`, `Service.Title`, y `Service.Description` deben ser únicos por sitio para prevenir fallos (panics) en tiempo de publicación.
 - **Compatible con TinyGo / Worker**: Diseñado para ejecutarse dentro de Cloudflare Workers sin usar `map[K]V` de Go, `reflect`, `encoding/json`, ni paquetes pesados de la biblioteca estándar.
