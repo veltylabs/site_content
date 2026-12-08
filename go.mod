@@ -11,7 +11,7 @@ require (
 	webtyp.com/storage v0.2.9
 )
 
-require webtyp.com/input v0.2.9
+require webtyp.com/input v0.2.15
 
 require (
 	webtyp.com/calendar v0.1.0 // indirect
