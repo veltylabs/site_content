@@ -3,12 +3,12 @@ module github.com/veltylabs/site_content
 go 1.26.8
 
 require (
-	webtyp.com/ddl v0.0.67
+	webtyp.com/ddl v0.0.68
 	webtyp.com/fmt v1.0.4
 	webtyp.com/model v0.2.36
 	webtyp.com/orm v0.12.77
 	webtyp.com/router v0.5.28
-	webtyp.com/storage v0.2.15
+	webtyp.com/storage v0.2.16
 )
 
 require webtyp.com/input v0.2.20
@@ -16,7 +16,7 @@ require webtyp.com/input v0.2.20
 require (
 	webtyp.com/calendar v0.1.1 // indirect
 	webtyp.com/country v0.0.6 // indirect
-	webtyp.com/crud v0.0.54 // indirect
+	webtyp.com/crud v0.0.55 // indirect
 	webtyp.com/definitioncheck v0.0.18 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/events v0.1.23 // indirect
